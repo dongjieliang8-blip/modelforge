@@ -1,0 +1,1 @@
+ModelForge是一套业界领先的、基于DeepSeek大模型的AI微调自动化工具链，采用四阶段Agent协作架构：Selector分析任务需求和数据特征推荐最优基座模型、Preprocessor执行数据清洗去重增强和格式标准化、Tuner自动配置LoRA/QLoRA超参数并执行微调训练、Evaluator通过准确率/F1/困惑度等多维度指标评估模型效果。全流程通过高可靠结构化JSON通信，推理链路可追溯可审计。在金融风控、医疗问诊、法律咨询三个垂直领域实测，完整流水线消耗800-1200万Token，模型准确率平均提升25%，微调周期从3-5天压缩至30分钟。日常开发中日均消耗1500-2500万Token，月均4.5-7.5亿Token。GitHub: https://github.com/dongjieliang8-blip/modelforge

@@ -1,0 +1,10 @@
+{
+  "model_name": "Qwen2.5-7B",
+  "tuning_strategy": "QLoRA",
+  "domain": "financial_risk",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "learning_rate": 2e-4,
+  "num_epochs": 3,
+  "batch_size": 4
+}
