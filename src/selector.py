@@ -12,7 +12,9 @@ class SelectorAgent:
                 return json.load(f)
 
         return {
-            "model_name": "Qwen2.5-7B",
+            "api_provider": "claude",
+            "model": "mimo-7b",
+            "model_name": "MiMo-7B",
             "tuning_strategy": "QLoRA",
             "lora_r": 16,
             "lora_alpha": 32,

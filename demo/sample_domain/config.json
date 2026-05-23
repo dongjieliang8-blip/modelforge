@@ -1,5 +1,6 @@
 {
-  "model_name": "Qwen2.5-7B",
+  "api_provider": "claude",
+  "model": "mimo-7b",
   "tuning_strategy": "QLoRA",
   "domain": "financial_risk",
   "lora_r": 16,

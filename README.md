@@ -30,7 +30,7 @@ python -m src.main run ./demo/sample_domain
 ## 技术栈
 
 - Python
-- Claude Code / DeepSeek API
+- Claude Code / DeepSeek API / MiMo 模型
 - Hugging Face Transformers
 
 ## License
