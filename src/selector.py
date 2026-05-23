@@ -12,9 +12,10 @@ class SelectorAgent:
                 return json.load(f)
 
         return {
-            "api_provider": "claude",
-            "model": "mimo-7b",
-            "model_name": "MiMo-7B",
+            "api_provider": "mimo",
+            "api_base": "https://token-plan-cn.xiaomimimo.com/anthropic",
+            "model": "mimo-v2.5",
+            "model_name": "MiMo-v2.5",
             "tuning_strategy": "QLoRA",
             "lora_r": 16,
             "lora_alpha": 32,
